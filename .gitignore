@@ -1,0 +1,24 @@
+# Node
+node_modules/
+mac-server/state.json
+
+# Images (ne pas commiter les oeuvres perso)
+mac-server/images/*
+!mac-server/images/.gitkeep
+
+# Android / Gradle
+firetv-app/.gradle/
+firetv-app/.idea/
+firetv-app/build/
+firetv-app/app/build/
+firetv-app/local.properties
+firetv-app/.kotlin/
+firetv-app/gradle/wrapper/gradle-wrapper.jar
+
+# macOS
+.DS_Store
+
+# Logs / éditeurs
+*.log
+*.swp
+.vscode/

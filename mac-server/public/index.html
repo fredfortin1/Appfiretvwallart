@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fire TV Wall Art — Contrôle</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Fire TV Wall Art</h1>
+    <div class="status">
+      <span id="tv-count" class="badge">0 TV</span>
+      <span id="mode-badge" class="badge">—</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="row">
+        <h2>Galerie</h2>
+        <button id="refresh">↻ Rafraîchir</button>
+      </div>
+      <p class="hint">Clique sur une image pour l'afficher. Coche pour construire une playlist.</p>
+      <div id="gallery" class="gallery"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Playlist (<span id="playlist-count">0</span>)</h2>
+      <ul id="playlist" class="playlist"></ul>
+      <div class="controls">
+        <label>Intervalle
+          <select id="interval">
+            <option value="10">10 s</option>
+            <option value="30">30 s</option>
+            <option value="60">1 min</option>
+            <option value="300" selected>5 min</option>
+            <option value="900">15 min</option>
+            <option value="1800">30 min</option>
+            <option value="3600">1 h</option>
+            <option value="10800">3 h</option>
+            <option value="21600">6 h</option>
+            <option value="43200">12 h</option>
+            <option value="86400">24 h</option>
+          </select>
+        </label>
+        <label><input type="checkbox" id="shuffle" /> Aléatoire</label>
+        <button id="start-slideshow" class="primary">▶ Démarrer diaporama</button>
+        <button id="stop-slideshow">■ Arrêter</button>
+        <button id="prev">⏮</button>
+        <button id="next">⏭</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Affichage</h2>
+      <div class="controls">
+        <label>Remplissage
+          <select id="fit-mode">
+            <option value="cover">Remplir le cadre (cover)</option>
+            <option value="fit">Image entière (fit)</option>
+          </select>
+        </label>
+        <label>Transition
+          <select id="transition">
+            <option value="fade">Fondu</option>
+            <option value="cut">Coupure</option>
+          </select>
+        </label>
+        <label>Durée fondu (ms)
+          <input type="number" id="transition-ms" min="0" max="10000" step="100" value="1200" />
+        </label>
+        <button id="apply-display">Appliquer</button>
+      </div>
+      <div class="controls">
+        <button id="sleep">🌙 Mettre en veille</button>
+        <button id="wake">☀ Réveiller</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

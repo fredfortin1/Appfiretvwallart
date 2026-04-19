@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wall Art</string>
+    <string name="settings_title">Adresse du serveur</string>
+    <string name="server_hint">Entre l\'adresse IP et le port du Mac (ex. 192.168.1.42:7878)</string>
+    <string name="save">Enregistrer</string>
+    <string name="enter_server">Entre une adresse valide</string>
+    <string name="connecting">Connexion…</string>
+    <string name="connecting_to">Connexion à %1$s…</string>
+    <string name="disconnected">Déconnecté : %1$s</string>
+</resources>

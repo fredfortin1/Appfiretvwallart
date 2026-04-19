@@ -1,0 +1,17 @@
+{
+  "name": "wallart-server",
+  "version": "1.0.0",
+  "description": "Serveur de contrôle pour Fire TV Wall Art",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.17.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
